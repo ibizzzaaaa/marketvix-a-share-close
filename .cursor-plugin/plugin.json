@@ -1,0 +1,19 @@
+{
+  "name": "marketvix-a-share-close",
+  "displayName": "MarketVIX A-Share Close",
+  "version": "1.0.0",
+  "description": "Check MarketVIX A-share publication dates, look up stocks by name or ticker, and read closing index moves and market breadth.",
+  "author": {
+    "name": "MarketVIX",
+    "email": "service@marketvix.org"
+  },
+  "repository": "https://github.com/ibizzzaaaa/marketvix-a-share-close",
+  "license": "MIT",
+  "keywords": [
+    "a-shares",
+    "china-equities",
+    "market-breadth",
+    "stock-search"
+  ],
+  "logo": "assets/marketvix.png"
+}
