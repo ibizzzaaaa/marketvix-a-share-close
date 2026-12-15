@@ -8,6 +8,16 @@
 | 按中文名称或代码查找 A 股，返回证券代码、名称和交易日期 | 贵州茅台的证券代码是什么？ |
 | 最近收盘的指数点位、涨跌幅，以及上涨家数、下跌家数和上涨比例 | 最近一个交易日 A 股涨跌家数各是多少？沪深 300 怎么走？ |
 
+## 十分钟体验 · 用 MCP 查盘后隐波差
+
+中证 1000 的隐含波动率比沪深 300 高还是低？用 Node.js 22 或更高版本，在仓库根目录运行[免费示例](examples/marketvix-pulse/)。无需安装 Cursor、Python 或其他依赖。
+
+```sh
+node examples/marketvix-pulse/free-pulse.mjs
+```
+
+脚本会确认最新复盘日，检索 `600519`，再查询该日的沪深 300 年化隐含波动率和大小盘隐波差。用输出的交易日核对[专题读数](https://marketvix.org/topics/size-spread?src=github)。也可以按[接入说明](https://marketvix.org/agents?src=github)在 MCP 客户端中查询。
+
 ## English
 
 Use this Cursor skill to check publication dates, find A-share stocks by name or ticker, and read closing index moves and market breadth. All three queries are free. They require Python 3.8+ and access to `marketvix.org`. No account or API key is required. Results carry the latest published trading or snapshot date.
